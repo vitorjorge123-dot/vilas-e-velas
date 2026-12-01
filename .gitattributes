@@ -1,0 +1,3 @@
+# Fim de linha sempre LF, em qualquer sistema. Sem isto, o Git no Windows baixa os
+# arquivos com CRLF e `npm run formato` (Prettier) reprova o projeto inteiro.
+* text=auto eol=lf
